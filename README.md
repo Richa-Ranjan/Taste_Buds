@@ -73,9 +73,6 @@ Layouts designed to adapt to different screen sizes and devices.
 
 The repository includes screenshots and image assets used in the website.
 
-**Homepage Preview**
-
-![TasteBuds Homepage](screen.png)
 
 **Website Assets**
 

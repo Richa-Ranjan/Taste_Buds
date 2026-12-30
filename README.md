@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="[YOUR_VERCEL_LIVE_URL]">🌐 Live Demo</a> •
+  <a href=https://tastebuds-one.vercel.app/#/>🌐 Live Demo</a> •
   <a href="https://tastebuds.co.in/">Original Website</a> •
   <a href="https://github.com/Richa-Ranjan/Taste_Buds">GitHub Repository</a>
 </p>

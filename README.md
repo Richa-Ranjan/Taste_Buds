@@ -105,7 +105,7 @@ Alternatively, use the VS Code Live Server extension for local development.
 
 ## 🌐 Live Demo
 
-**Live Website:** [Add your Vercel deployment URL here]
+**Live Website:** https://tastebuds-one.vercel.app/#/
 
 ## 🎯 Project Objective
 

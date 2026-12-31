@@ -529,11 +529,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="flex flex-wrap gap-3 pt-2">
               <a href="#/menus" data-route="/menus" class="px-6 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">Explore Menus</a>
               <a href="#/live-food-stations" data-route="/live-food-stations" class="px-6 py-3 rounded border border-light-primary text-light-primary font-label text-label-lg hover:bg-light-primary hover:text-light-on-primary transition-colors">Live Food Stations</a>
-              <a href="../../uploads/taste-buds-menu-79d184.pdf" download="Taste-Buds-Master-Menu.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-3 rounded border border-champagne-gold bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary transition-colors">
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">picture_as_pdf</span>
-                <span>Download Menu PDF</span>
-              </a>
-            </div>
+              </div>
           </div>
         </div>
       </section>
@@ -833,51 +829,146 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         });
       }
 
-      // Quick Help Chatbot
+      // Shared canonical menu catalogue is available to the chatbot on every page.
+      window.tasteBudsMenuSource = [{"menu": "ice", "section": "Ice Creams", "name": "Triple Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Shahi Tukda"}, {"menu": "ice", "section": "Ice Creams", "name": "Cassata Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Arabian Delight"}, {"menu": "ice", "section": "Ice Creams", "name": "Kulfi Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Gulkand Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Mango Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Paan Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Chikoo (Sapota) Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Cardamom Pistachio Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Saffron Almond Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Rose Petal Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Masala Chai Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Coconut Cardamom Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Jaggery Vanilla Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Guava Swirl Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Coconut Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Blueberry Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Honey Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Irish Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Fruit Salad with Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Caramel Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Chocolate Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Vanilla Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Strawberry Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Butter Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Pista Ice Cream"}, {"menu": "ice", "section": "Ice Creams", "name": "Hot Chocolate"}, {"menu": "bengali", "section": "Bengali Veg Starters", "name": "Mini Mochar Chop"}, {"menu": "bengali", "section": "Bengali Veg Starters", "name": "Postor Bora"}, {"menu": "bengali", "section": "Bengali Veg Starters", "name": "Cocktail Paneer Pasanda"}, {"menu": "bengali", "section": "Bengali Veg Starters", "name": "Chhana Motorshutir Chop"}, {"menu": "bengali", "section": "Bengali Non-Veg Starters", "name": "Gandhoraj Fried Chicken"}, {"menu": "bengali", "section": "Bengali Non-Veg Starters", "name": "Lote Machher Bora"}, {"menu": "bengali", "section": "Bengali Non-Veg Starters", "name": "Mourola Machher Fry"}, {"menu": "bengali", "section": "Bengali Non-Veg Starters", "name": "Bagda Chingri Cutlet"}, {"menu": "bengali", "section": "Bengali Non-Veg Starters", "name": "Cocktail Fish Finger"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Green Peas Kachori"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Radhaballavi"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Luchi"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Bhaja Masala Aloo Dum"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Lomba Begun Bhaja"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Cholar Dal Narkel Diye"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Fish Paturi"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Fish Fry"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Fish Roll"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Kancha Lonka Dhonepata Murgi"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Bengali Chicken Kosha"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Chicken Dak Bungalow"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Golda Chingrir Malaikari"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Chital Macher Muitha"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Golbarir Kosha Mangsho"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Basanti Pulao"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Kaju Kismis Pulao"}, {"menu": "bengali", "section": "Main Course Non-Veg", "name": "Steamed Basmati"}, {"menu": "bengali", "section": "Main Course Veg", "name": "Mochar Paturi"}, {"menu": "bengali", "section": "Main Course Veg", "name": "Vegetable Cutlet"}, {"menu": "bengali", "section": "Main Course Veg", "name": "Fulkopir Roast"}, {"menu": "bengali", "section": "Main Course Veg", "name": "Aloo Rosha"}, {"menu": "bengali", "section": "Main Course Veg", "name": "Borir Jhal"}, {"menu": "bengali", "section": "Main Course Veg", "name": "Chhanar Kalia"}, {"menu": "bengali", "section": "Main Course Veg", "name": "Dhokar Dalna"}, {"menu": "bengali", "section": "Main Course Veg", "name": "Chanar Kofta"}, {"menu": "bengali", "section": "Bengali Fish Dishes", "name": "Shorshe Ilish (Hilsa in Mustard)"}, {"menu": "bengali", "section": "Bengali Fish Dishes", "name": "Macher Jhol"}, {"menu": "bengali", "section": "Bengali Fish Dishes", "name": "Doi Maach"}, {"menu": "bengali", "section": "Bengali Fish Dishes", "name": "Chingri Malai Curry"}, {"menu": "bengali", "section": "Bengali Fish Dishes", "name": "Ilish Bhapa"}, {"menu": "bengali", "section": "Bengali Fish Dishes", "name": "Rui Kalia"}, {"menu": "bengali", "section": "Bengali Fish Dishes", "name": "Pabda Jhal"}, {"menu": "bengali", "section": "Bengali Fish Dishes", "name": "Chingri Posto"}, {"menu": "bengali", "section": "Bengali Fish Dishes", "name": "Tel Koi"}, {"menu": "bengali", "section": "Sweet Endings", "name": "Kolkatar Rosogolla"}, {"menu": "bengali", "section": "Sweet Endings", "name": "Pantua"}, {"menu": "bengali", "section": "Sweet Endings", "name": "Rajbhog"}, {"menu": "bengali", "section": "Sweet Endings", "name": "Makha Sandesh"}, {"menu": "bengali", "section": "Sweet Endings", "name": "Sandesh Paturi"}, {"menu": "bengali", "section": "Sweet Endings", "name": "Hot Malpua"}, {"menu": "bengali", "section": "Sweet Endings", "name": "Mishti Doi"}, {"menu": "bengali", "section": "Live Chaat & Soup", "name": "Fuchka – Khatta"}, {"menu": "bengali", "section": "Live Chaat & Soup", "name": "Fuchka – Meetha"}, {"menu": "bengali", "section": "Live Chaat & Soup", "name": "Fuchka – Dahi"}, {"menu": "bengali", "section": "Live Chaat & Soup", "name": "Churmur"}, {"menu": "bengali", "section": "Live Chaat & Soup", "name": "Papri Chaat"}, {"menu": "bengali", "section": "Live Chaat & Soup", "name": "Dahi Vada"}, {"menu": "bengali", "section": "Live Chaat & Soup", "name": "Chicken Shorba"}, {"menu": "bengali", "section": "Live Chaat & Soup", "name": "Tomato Basil Shorba"}, {"menu": "bengali", "section": "Salads", "name": "Fresh Garden Greens"}, {"menu": "bengali", "section": "Salads", "name": "Russian Salad"}, {"menu": "bengali", "section": "Salads", "name": "Bean Sprout Salad"}, {"menu": "bengali", "section": "Salads", "name": "Waldorf Salad"}, {"menu": "classic", "section": "Breads & Rice", "name": "Naan"}, {"menu": "classic", "section": "Breads & Rice", "name": "Masala Kulcha"}, {"menu": "classic", "section": "Breads & Rice", "name": "Tandoori Roti"}, {"menu": "classic", "section": "Breads & Rice", "name": "Lachha Paratha"}, {"menu": "classic", "section": "Breads & Rice", "name": "Roomali Roti"}, {"menu": "classic", "section": "Breads & Rice", "name": "Hing Kachori"}, {"menu": "classic", "section": "Breads & Rice", "name": "Matar Kachori"}, {"menu": "classic", "section": "Breads & Rice", "name": "Shahi Jeera Pulao"}, {"menu": "classic", "section": "Breads & Rice", "name": "Zafrani Pulao"}, {"menu": "classic", "section": "Breads & Rice", "name": "Basanti Pulao"}, {"menu": "classic", "section": "Breads & Rice", "name": "Steamed Basmati"}, {"menu": "classic", "section": "Breads & Rice", "name": "Veg Biryani"}, {"menu": "classic", "section": "Dessert", "name": "Gulab Jamun"}, {"menu": "classic", "section": "Dessert", "name": "Malpua"}, {"menu": "classic", "section": "Dessert", "name": "Baked Gulab Jamun"}, {"menu": "classic", "section": "Dessert", "name": "Baked Rasgulla"}, {"menu": "classic", "section": "Dessert", "name": "Baked Mihidana"}, {"menu": "classic", "section": "Dessert", "name": "Rasmalai"}, {"menu": "classic", "section": "Dessert", "name": "Gajar Ka Halwa"}, {"menu": "classic", "section": "Dessert", "name": "Moong Dal Halwa"}, {"menu": "classic", "section": "Dessert", "name": "Kesaria Jalebi"}, {"menu": "classic", "section": "Dessert", "name": "Rabri"}, {"menu": "classic", "section": "Dessert", "name": "Ice Cream (choose 2 flavours)"}, {"menu": "classic", "section": "Soup & Salad", "name": "Chicken Clear Soup"}, {"menu": "classic", "section": "Soup & Salad", "name": "Chicken Sweet Corn Soup"}, {"menu": "classic", "section": "Soup & Salad", "name": "Cream of Chicken Soup"}, {"menu": "classic", "section": "Soup & Salad", "name": "Tomato Basil Shorba"}, {"menu": "classic", "section": "Soup & Salad", "name": "Lemon Coriander Soup"}, {"menu": "classic", "section": "Soup & Salad", "name": "Manchow Soup"}, {"menu": "classic", "section": "Soup & Salad", "name": "Hot & Sour Soup"}, {"menu": "classic", "section": "Soup & Salad", "name": "Fresh Green Salad"}, {"menu": "classic", "section": "Soup & Salad", "name": "Kachumber"}, {"menu": "classic", "section": "Soup & Salad", "name": "Lachha Salad"}, {"menu": "classic", "section": "Soup & Salad", "name": "Beans Sprout Salad"}, {"menu": "classic", "section": "Soup & Salad", "name": "Russian Salad"}, {"menu": "classic", "section": "Soup & Salad", "name": "Charred Grilled Veg"}, {"menu": "classic", "section": "Soup & Salad", "name": "Chicken Caesar Salad"}, {"menu": "classic", "section": "Veg Main Course", "name": "Dal Makhani"}, {"menu": "classic", "section": "Veg Main Course", "name": "Dal Panchmel"}, {"menu": "classic", "section": "Veg Main Course", "name": "Yellow Dal Tadka"}, {"menu": "classic", "section": "Veg Main Course", "name": "Paneer Makhanwala"}, {"menu": "classic", "section": "Veg Main Course", "name": "Paneer Tikka Lababdar"}, {"menu": "classic", "section": "Veg Main Course", "name": "Shahi Paneer"}, {"menu": "classic", "section": "Veg Main Course", "name": "Malai Kofta"}, {"menu": "classic", "section": "Veg Main Course", "name": "Navratan Korma"}, {"menu": "classic", "section": "Veg Main Course", "name": "Tawa Tamanchi"}, {"menu": "classic", "section": "Veg Main Course", "name": "Mix Veg Jalfrezi"}, {"menu": "classic", "section": "Veg Main Course", "name": "Kadhai Vegetables"}, {"menu": "classic", "section": "Veg Main Course", "name": "Kashmiri Aloo Dum"}, {"menu": "classic", "section": "Non-Veg Appetizers", "name": "Murgh Reshmi Kebab"}, {"menu": "classic", "section": "Non-Veg Appetizers", "name": "Murgh Hariyali Kebab"}, {"menu": "classic", "section": "Non-Veg Appetizers", "name": "Murgh Badami Kebab"}, {"menu": "classic", "section": "Non-Veg Appetizers", "name": "Murgh Tikka"}, {"menu": "classic", "section": "Non-Veg Appetizers", "name": "Gandhoraj Fried Chicken"}, {"menu": "classic", "section": "Non-Veg Appetizers", "name": "Chicken Lollipop"}, {"menu": "classic", "section": "Non-Veg Appetizers", "name": "Chicken Shashlik"}, {"menu": "classic", "section": "Non-Veg Appetizers", "name": "Fish Tikka – Gandharaj"}, {"menu": "classic", "section": "Non-Veg Appetizers", "name": "Fish Tikka – Ajwaini"}, {"menu": "classic", "section": "Non-Veg Appetizers", "name": "Fish Tikka – Malai"}, {"menu": "classic", "section": "Non-Veg Appetizers", "name": "Cocktail Fish Finger"}, {"menu": "classic", "section": "Non-Veg Appetizers", "name": "Fish Orly"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Fish Amritsari"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Diamond Fish Fry"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Grilled Fish with Lemon Butter"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Kadhai Murgh"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Murgh Makhanwala"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Murgh Tikka Lababdar"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Murgh Rezala"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Chicken Chaap"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Chicken Biryani"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Mutton Kosha"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Mutton Bhuna"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Mutton Rogan Josh"}, {"menu": "classic", "section": "Non-Veg Main Course", "name": "Mutton Biryani"}, {"menu": "classic", "section": "Veg Appetizers", "name": "Paneer Tikka – Ajwaini"}, {"menu": "classic", "section": "Veg Appetizers", "name": "Paneer Tikka – Achari"}, {"menu": "classic", "section": "Veg Appetizers", "name": "Paneer Tikka – Kasturi"}, {"menu": "classic", "section": "Veg Appetizers", "name": "Paneer Shashlik"}, {"menu": "classic", "section": "Veg Appetizers", "name": "Tandoori Aloo"}, {"menu": "classic", "section": "Veg Appetizers", "name": "Hara Bhara Kebab"}, {"menu": "classic", "section": "Veg Appetizers", "name": "Dahi Kebab"}, {"menu": "classic", "section": "Veg Appetizers", "name": "Cheese & Corn Croquette"}, {"menu": "classic", "section": "Veg Appetizers", "name": "Crispy Chilli Baby Corn"}, {"menu": "classic", "section": "Chaat Counter", "name": "Fuchka – Khatta"}, {"menu": "classic", "section": "Chaat Counter", "name": "Fuchka – Meetha"}, {"menu": "classic", "section": "Chaat Counter", "name": "Fuchka – Dahi"}, {"menu": "classic", "section": "Chaat Counter", "name": "Papri Chaat"}, {"menu": "classic", "section": "Chaat Counter", "name": "Aloo Tikki Chhole"}, {"menu": "classic", "section": "Chaat Counter", "name": "Dahi Vada"}, {"menu": "classic", "section": "Chaat Counter", "name": "Raj Kachori"}, {"menu": "classic", "section": "Chaat Counter", "name": "Bhature Chhole"}, {"menu": "classic", "section": "Chaat Counter", "name": "Pav Bhaji"}, {"menu": "classic", "section": "Chaat Counter", "name": "Kulcha Chhole"}, {"menu": "classic", "section": "Chaat Counter", "name": "Chilla"}, {"menu": "classic", "section": "Chaat Counter", "name": "Samosa Ragda Chaat"}, {"menu": "fusion", "section": "Global Corners", "name": "Amritsari Counter – Reshmi Roomali"}, {"menu": "fusion", "section": "Global Corners", "name": "Amritsari Kulcha"}, {"menu": "fusion", "section": "Global Corners", "name": "Chholey Amritsari"}, {"menu": "fusion", "section": "Global Corners", "name": "Dal Makhni"}, {"menu": "fusion", "section": "Global Corners", "name": "Soya Chaap"}, {"menu": "fusion", "section": "Global Corners", "name": "Keema Chholey"}, {"menu": "fusion", "section": "Global Corners", "name": "Lucknowi Corner – Mutton Galouti Kebab"}, {"menu": "fusion", "section": "Global Corners", "name": "Vegetable Galouti Kebab"}, {"menu": "fusion", "section": "Global Corners", "name": "Ulta Tawa Paratha"}, {"menu": "fusion", "section": "Global Corners", "name": "Khowsuey Counter"}, {"menu": "fusion", "section": "Global Corners", "name": "Mutton Haleem Counter"}, {"menu": "fusion", "section": "Fresh & Crisp", "name": "Fresh Garden Greens"}, {"menu": "fusion", "section": "Fresh & Crisp", "name": "Russian Salad"}, {"menu": "fusion", "section": "Fresh & Crisp", "name": "Pasta Salad"}, {"menu": "fusion", "section": "Fresh & Crisp", "name": "Caesar Salad"}, {"menu": "fusion", "section": "Fresh & Crisp", "name": "Hawaiian Salad"}, {"menu": "fusion", "section": "Fresh & Crisp", "name": "Bean Sprout Salad"}, {"menu": "fusion", "section": "Fresh & Crisp", "name": "Chinese Bhel"}, {"menu": "fusion", "section": "Non-Veg Small Plates", "name": "Crispy Chilli Chicken"}, {"menu": "fusion", "section": "Non-Veg Small Plates", "name": "Hot Basil Chicken"}, {"menu": "fusion", "section": "Non-Veg Small Plates", "name": "Chicken Thai Wanton"}, {"menu": "fusion", "section": "Non-Veg Small Plates", "name": "Pan-Fried Fish"}, {"menu": "fusion", "section": "Non-Veg Small Plates", "name": "Fish Orly"}, {"menu": "fusion", "section": "Non-Veg Small Plates", "name": "Prawn Tempura"}, {"menu": "fusion", "section": "Non-Veg Small Plates", "name": "Chicken Kebab – Reshmi"}, {"menu": "fusion", "section": "Non-Veg Small Plates", "name": "Chicken Kebab – Malai"}, {"menu": "fusion", "section": "Non-Veg Small Plates", "name": "Chicken Kebab – Hariyali"}, {"menu": "fusion", "section": "Charcoal Grill", "name": "Chicken Pyare Kebab"}, {"menu": "fusion", "section": "Charcoal Grill", "name": "Chicken Tikka – Malai"}, {"menu": "fusion", "section": "Charcoal Grill", "name": "Chicken Tikka – Hariyali"}, {"menu": "fusion", "section": "Charcoal Grill", "name": "Chicken Tikka – Reshmi"}, {"menu": "fusion", "section": "Charcoal Grill", "name": "Chicken Tikka – Tangdi"}, {"menu": "fusion", "section": "Charcoal Grill", "name": "Paneer Tikka – Malai"}, {"menu": "fusion", "section": "Charcoal Grill", "name": "Paneer Tikka – Kasuri Methi"}, {"menu": "fusion", "section": "Charcoal Grill", "name": "Paneer Tikka – Ajwaini"}, {"menu": "fusion", "section": "Charcoal Grill", "name": "Paneer Tikka – Achari"}, {"menu": "fusion", "section": "Charcoal Grill", "name": "Vegetable Seekh Kebab"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Green Peas Kachori"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Naan"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Masala Kulcha"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Roomali Roti"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Kashmiri Aloo Dum"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Dal Maharani"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Paneer Pasanda"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Paneer Tikka Lababdar"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Kadai Paneer"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Tawa Tamanchi"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Navratan Korma"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Kadai Vegetable"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Corn Palak"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Methi Mutter Malai"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Malai Kofta"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Vegetable Biryani"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Zafrani Pulao"}, {"menu": "fusion", "section": "Main Course – Veg", "name": "Steamed Basmati"}, {"menu": "fusion", "section": "Veg Small Plates", "name": "Honey Chilli Baby Corn"}, {"menu": "fusion", "section": "Veg Small Plates", "name": "Cheese Corn Balls"}, {"menu": "fusion", "section": "Veg Small Plates", "name": "Paneer Shashlik"}, {"menu": "fusion", "section": "Veg Small Plates", "name": "Jalapeño Cheese Poppers"}, {"menu": "fusion", "section": "Veg Small Plates", "name": "Hara Bhara Kebab"}, {"menu": "fusion", "section": "Veg Small Plates", "name": "Dahi Ke Kebab"}, {"menu": "fusion", "section": "Veg Small Plates", "name": "Cocktail Samosa"}, {"menu": "fusion", "section": "Veg Small Plates", "name": "Cheese Corn Roll"}, {"menu": "fusion", "section": "Main Course – Non-Veg", "name": "Diamond Fish Fry"}, {"menu": "fusion", "section": "Main Course – Non-Veg", "name": "Fish Cordon Bleu"}, {"menu": "fusion", "section": "Main Course – Non-Veg", "name": "Prawn Malaikari"}, {"menu": "fusion", "section": "Main Course – Non-Veg", "name": "Chicken Chaap"}, {"menu": "fusion", "section": "Main Course – Non-Veg", "name": "Chicken Tikka Lababdar"}, {"menu": "fusion", "section": "Main Course – Non-Veg", "name": "Chicken Korma"}, {"menu": "fusion", "section": "Main Course – Non-Veg", "name": "Mutton Rogan Josh"}, {"menu": "fusion", "section": "Main Course – Non-Veg", "name": "Mutton Rahra"}, {"menu": "fusion", "section": "Main Course – Non-Veg", "name": "Mutton Korma"}, {"menu": "fusion", "section": "Main Course – Non-Veg", "name": "Mutton Dum Biryani"}, {"menu": "fusion", "section": "Main Course – Non-Veg", "name": "Awadhi Chicken Biryani"}, {"menu": "fusion", "section": "Desserts", "name": "Daulat Ki Chaat"}, {"menu": "fusion", "section": "Desserts", "name": "Kesaria Jalebi with Rabri"}, {"menu": "fusion", "section": "Desserts", "name": "Malpua with Rabri"}, {"menu": "fusion", "section": "Desserts", "name": "Sandesh Paturi"}, {"menu": "fusion", "section": "Desserts", "name": "Kesaria Rajbhog"}, {"menu": "fusion", "section": "Desserts", "name": "Baked Chum Chum"}, {"menu": "fusion", "section": "Desserts", "name": "Hot Brownie"}, {"menu": "fusion", "section": "Desserts", "name": "Tiramisu"}, {"menu": "fusion", "section": "Desserts", "name": "Assorted Mousse"}, {"menu": "fusion", "section": "Desserts", "name": "Ice Cream – Nolen Gur"}, {"menu": "fusion", "section": "Desserts", "name": "Ice Cream – Daab Malai"}, {"menu": "fusion", "section": "Desserts", "name": "Ice Cream – Chocolate"}, {"menu": "fusion", "section": "Desserts", "name": "Ice Cream – Mango"}, {"menu": "fusion", "section": "Desserts", "name": "Ice Cream – Strawberry"}, {"menu": "fusion", "section": "Live Experiences", "name": "Fuchka"}, {"menu": "fusion", "section": "Live Experiences", "name": "Papri Chaat"}, {"menu": "fusion", "section": "Live Experiences", "name": "Dahi Vada"}, {"menu": "fusion", "section": "Live Experiences", "name": "Ragda Samosa Chaat"}, {"menu": "fusion", "section": "Live Experiences", "name": "Mini Raj Kachori"}, {"menu": "fusion", "section": "Live Experiences", "name": "Chicken Hot & Sour Soup"}, {"menu": "fusion", "section": "Live Experiences", "name": "Cream of Mushroom Soup"}, {"menu": "fusion", "section": "Live Experiences", "name": "Chicken & Cheese Momo"}, {"menu": "fusion", "section": "Live Experiences", "name": "Gandhoraj Momo"}, {"menu": "fusion", "section": "Live Experiences", "name": "Classic Veg Momo"}, {"menu": "fusion", "section": "Live Experiences", "name": "Corn & Mushroom Momo"}, {"menu": "fusion", "section": "Live Experiences", "name": "Live Mini Pizza – Chicken"}, {"menu": "fusion", "section": "Live Experiences", "name": "Live Mini Pizza – Veg"}, {"menu": "speciality", "section": "Gourmet Veg Appetizers", "name": "Honey Chilli Baby Corn"}, {"menu": "speciality", "section": "Gourmet Veg Appetizers", "name": "Cheese Corn Ball"}, {"menu": "speciality", "section": "Gourmet Veg Appetizers", "name": "Paneer Shashlik"}, {"menu": "speciality", "section": "Gourmet Veg Appetizers", "name": "Jalapeño Cheese Poppers"}, {"menu": "speciality", "section": "Gourmet Veg Appetizers", "name": "Hara Bhara Kebab"}, {"menu": "speciality", "section": "Gourmet Veg Appetizers", "name": "Dahi Ke Kebab"}, {"menu": "speciality", "section": "Gourmet Veg Appetizers", "name": "Cocktail Samosa"}, {"menu": "speciality", "section": "Charcoal Grill", "name": "Chicken Pyare Kebab"}, {"menu": "speciality", "section": "Charcoal Grill", "name": "Chicken Tikka – Malai"}, {"menu": "speciality", "section": "Charcoal Grill", "name": "Chicken Tikka – Hariyali"}, {"menu": "speciality", "section": "Charcoal Grill", "name": "Chicken Tikka – Kasuri Methi"}, {"menu": "speciality", "section": "Charcoal Grill", "name": "Chicken Tikka – Reshmi"}, {"menu": "speciality", "section": "Charcoal Grill", "name": "Chicken Tikka – Tangdi"}, {"menu": "speciality", "section": "Charcoal Grill", "name": "Paneer Tikka – Malai"}, {"menu": "speciality", "section": "Charcoal Grill", "name": "Paneer Tikka – Kasuri Methi"}, {"menu": "speciality", "section": "Charcoal Grill", "name": "Paneer Tikka – Ajwaini"}, {"menu": "speciality", "section": "Charcoal Grill", "name": "Paneer Tikka – Achari"}, {"menu": "speciality", "section": "Charcoal Grill", "name": "Vegetable Seekh Kebab"}, {"menu": "speciality", "section": "Signature Live Experiences", "name": "Amritsari Counter – Reshmi Roomali"}, {"menu": "speciality", "section": "Signature Live Experiences", "name": "Amritsari Kulcha"}, {"menu": "speciality", "section": "Signature Live Experiences", "name": "Chholey Amritsari"}, {"menu": "speciality", "section": "Signature Live Experiences", "name": "Dal Makhni"}, {"menu": "speciality", "section": "Signature Live Experiences", "name": "Soya Chaap"}, {"menu": "speciality", "section": "Signature Live Experiences", "name": "Keema Chholey"}, {"menu": "speciality", "section": "Signature Live Experiences", "name": "Mutton Haleem Counter"}, {"menu": "speciality", "section": "Signature Live Experiences", "name": "Khowsuey Counter"}, {"menu": "speciality", "section": "Signature Live Experiences", "name": "Lucknowi Corner – Mutton Galouti"}, {"menu": "speciality", "section": "Signature Live Experiences", "name": "Vegetable Galouti"}, {"menu": "speciality", "section": "Signature Live Experiences", "name": "Ulta Tawa Paratha"}, {"menu": "speciality", "section": "Gourmet Non-Veg Appetizers", "name": "Crispy Chilli Chicken"}, {"menu": "speciality", "section": "Gourmet Non-Veg Appetizers", "name": "Hot Basil Chicken"}, {"menu": "speciality", "section": "Gourmet Non-Veg Appetizers", "name": "Chicken Thai Wanton"}, {"menu": "speciality", "section": "Gourmet Non-Veg Appetizers", "name": "Pan-Fried Fish"}, {"menu": "speciality", "section": "Gourmet Non-Veg Appetizers", "name": "Fish Orly"}, {"menu": "speciality", "section": "Gourmet Non-Veg Appetizers", "name": "Prawn Tempura"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Diamond Fish Fry"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Fish Cordon Bleu"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Prawn Malaikari"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Chicken Chaap"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Chicken Tikka Lababdar"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Chicken Korma"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Chicken Do Pyaza"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Mutton Rogan Josh"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Mutton Rahra"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Mutton Korma"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Mutton Do Pyaza"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Mutton Dum Biryani"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Awadhi Chicken Biryani"}, {"menu": "speciality", "section": "Main Course Non-Veg", "name": "Zafrani Pulao"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Daulat Ki Chaat"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Kesaria Jalebi with Rabri"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Malpua with Rabri"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Sandesh Paturi"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Kesaria Rajbhog"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Baked Chum Chum"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Gajar Halwa"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Moong Dal Halwa"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Hot Brownie"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Baked Alaska"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Tiramisu"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Assorted Mousse"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Ice Cream – Tutti Frutti"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Ice Cream – Monte Carlo"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Stone Ice Cream"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Nolen Gur Kulfi"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Daab Malai Kulfi"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Pista Kulfi"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Sitafal Kulfi"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Mango Kulfi"}, {"menu": "speciality", "section": "Dessert Theatre", "name": "Kiwi Kulfi"}, {"menu": "speciality", "section": "Salads", "name": "Fresh Garden Greens"}, {"menu": "speciality", "section": "Salads", "name": "Russian Salad"}, {"menu": "speciality", "section": "Salads", "name": "Pasta Salad"}, {"menu": "speciality", "section": "Salads", "name": "Caesar Salad"}, {"menu": "speciality", "section": "Salads", "name": "Hawaiian Salad"}, {"menu": "speciality", "section": "Salads", "name": "Bean Sprout Salad"}, {"menu": "speciality", "section": "Salads", "name": "Chinese Bhel"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Green Peas Kachori"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Thin Crust Naan"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Masala Kulcha"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Roomali Roti"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Kashmiri Aloo Dum"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Dal Maharani"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Vegetable Cutlet"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Paneer Pasanda"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Paneer Tikka Lababdar"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Kadai Paneer"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Paneer Makhani"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Tawa Tamanchi"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Navratan Korma"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Kadai Vegetable"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Corn Palak"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Methi Mutter Malai"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Malai Kofta"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Vegetable Biryani"}, {"menu": "speciality", "section": "Main Course Veg", "name": "Steamed Basmati"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Fuchka"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Papri Chaat"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Dahi Vada"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Ragda Samosa Chaat"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Chilla"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Chicken Hot & Sour Soup"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Cream of Mushroom Soup"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Chicken & Cheese Momo"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Gandhoraj Momo"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Water Chestnut Momo"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Classic Veg Momo"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Corn & Mushroom Momo"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Zucchini-Carrot-Beetroot Momo"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Mini Pizza – Chicken"}, {"menu": "speciality", "section": "Live Counter Collection", "name": "Mini Pizza – Veg"}, {"menu": "biryani", "section": "Non-Veg Main Course", "name": "Chicken Biryani"}];
+
+      // Quick Help Chatbot — menu-aware, typo-tolerant, concise and duplicate-free.
       const helpPanel = document.getElementById('quick-help-panel');
       const toggleHelp = document.getElementById('toggle-help-btn');
       const closeHelp = document.getElementById('close-help-btn');
       const helpMessages = document.getElementById('help-messages');
-      toggleHelp.addEventListener('click', () => { helpPanel.hidden = !helpPanel.hidden; });
-      closeHelp.addEventListener('click', () => { helpPanel.hidden = true; });
-      document.querySelectorAll('.help-q').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const userMsg = document.createElement('div');
-          userMsg.className = 'self-end bg-light-primary text-light-on-primary rounded-md px-3 py-1.5 font-body text-body-sm';
-          userMsg.textContent = btn.textContent;
-          const botMsg = document.createElement('div');
-          botMsg.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-2.5 font-body text-body-sm text-light-on-surface';
-          botMsg.textContent = btn.dataset.reply;
-          helpMessages.appendChild(userMsg);
-          helpMessages.appendChild(botMsg);
-          helpMessages.scrollTop = helpMessages.scrollHeight;
-        });
-      });
       const chatbotForm = document.getElementById('chatbot-form');
       const chatbotInput = document.getElementById('chatbot-input');
-      if (chatbotForm && chatbotInput && helpMessages) {
-        chatbotForm.addEventListener('submit', (event) => {
-          event.preventDefault();
-          const question = chatbotInput.value.trim();
-          if (!question) return;
-          const userMsg = document.createElement('div');
-          userMsg.className = 'self-end max-w-[90%] bg-light-primary text-light-on-primary rounded-md px-3 py-2 font-body text-body-sm';
-          userMsg.textContent = question;
-          const botMsg = document.createElement('div');
-          botMsg.className = 'max-w-[95%] bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-2.5 font-body text-body-sm text-light-on-surface';
-          const q = question.toLowerCase();
-          let answer = 'Thanks for your question. For a tailored answer and confirmation of availability, please speak with our catering team at +91 98300 78211 or +91 98319 93523.';
-          if (/package|silver|premium|platinum|price|cost|budget/.test(q)) answer = 'Taste Buds offers Silver, Premium and Platinum package experiences. The final menu and quotation depend on your event, guest count, venue and preferences. Please call +91 98300 78211 or +91 98319 93523 for a tailored discussion.';
-          else if (/veg|vegetarian|non.?veg|bengali|food|dish|menu|starter|dessert|sweet|fish|chicken|mutton|prawn/.test(q)) answer = 'Our listed menu includes vegetarian and non-vegetarian starters, main courses, Bengali specialities, seafood, rice dishes and desserts. Use the Menu search to check whether a particular dish is listed. For custom requests, call +91 98300 78211 or +91 98319 93523.';
-          else if (/wedding|birthday|corporate|event|party|guest|booking|book|date|venue/.test(q)) answer = 'We provide catering for weddings, social celebrations, private gatherings and corporate events. Share your event date, venue and expected guest count through the booking form, or call +91 98300 78211 / +91 98319 93523.';
-          else if (/contact|phone|call|whatsapp|email|talk/.test(q)) answer = 'You can call +91 98300 78211 or +91 98319 93523, message us on WhatsApp at +91 98300 78211, or email enquiry.tastebuds@gmail.com.';
-          botMsg.textContent = answer;
-          helpMessages.appendChild(userMsg);
-          helpMessages.appendChild(botMsg);
-          chatbotInput.value = '';
-          helpMessages.scrollTop = helpMessages.scrollHeight;
+      if (toggleHelp && helpPanel) toggleHelp.addEventListener('click', () => { helpPanel.hidden = !helpPanel.hidden; });
+      if (closeHelp && helpPanel) closeHelp.addEventListener('click', () => { helpPanel.hidden = true; });
+
+      const normalizeFoodText = (value) => String(value || '').toLowerCase()
+        .normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+      const editDistance = (a, b) => {
+        if (a === b) return 0;
+        if (!a) return b.length; if (!b) return a.length;
+        let prev = Array.from({length: b.length + 1}, (_, i) => i);
+        for (let i = 1; i <= a.length; i++) {
+          const cur = [i];
+          for (let j = 1; j <= b.length; j++) cur[j] = Math.min(cur[j-1] + 1, prev[j] + 1, prev[j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+          prev = cur;
+        }
+        return prev[b.length];
+      };
+      const getMenuData = () => Array.isArray(window.tasteBudsMenuSource) ? window.tasteBudsMenuSource : [];
+      const menuLabelMap = {ice:'Ice Creams',bengali:'Bengali Heritage',classic:'Classic Celebration',fusion:'Grand Fusion',speciality:'Taste Buds Speciality',biryani:'Classic Celebration'};
+      const uniqueDishes = (items) => {
+        const seen = new Set();
+        return items.filter(item => { const key = normalizeFoodText(item.name); if (!key || seen.has(key)) return false; seen.add(key); return true; });
+      };
+      const findMenuMatches = (query) => {
+        const data = uniqueDishes(getMenuData());
+        const q = normalizeFoodText(query);
+        if (!q) return [];
+        const tokens = q.split(' ').filter(Boolean);
+        const aliases = {biryani:['briyani','bryani','biriyani','beryani'],paneer:['panir','panner'],chowmein:['chowmin','chomin'],momo:['momos'],dal:['daal','dahl']};
+        const expanded = new Set([q]);
+        Object.entries(aliases).forEach(([canonical, variants]) => { if (canonical === q || variants.includes(q)) { expanded.add(canonical); variants.forEach(v => expanded.add(v)); } });
+        const scored = data.map(d => {
+          const name = normalizeFoodText(d.name), section = normalizeFoodText(d.section), hay = `${name} ${section}`;
+          let score = 0;
+          expanded.forEach(term => { if (name === term) score = Math.max(score, 100); else if (name.includes(term)) score = Math.max(score, 85); else if (section.includes(term)) score = Math.max(score, 45); });
+          if (!score && tokens.length) {
+            const nameWords = name.split(' ');
+            const best = Math.min(...tokens.flatMap(t => nameWords.map(w => editDistance(t,w))));
+            if (best <= (tokens.some(t => t.length <= 4) ? 1 : 2)) score = 65 - best * 10;
+            else if (tokens.every(t => hay.includes(t))) score = 55;
+          }
+          return {dish:d, score};
+        }).filter(x => x.score > 0).sort((a,b) => b.score-a.score || a.dish.name.localeCompare(b.dish.name));
+        return scored.map(x => x.dish);
+      };
+      const addChatText = (text, fromUser=false) => {
+        const node = document.createElement('div');
+        node.className = fromUser
+          ? 'self-end max-w-[90%] bg-light-primary text-light-on-primary rounded-md px-3 py-2 font-body text-body-sm'
+          : 'max-w-[95%] bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-2.5 font-body text-body-sm text-light-on-surface';
+        node.textContent = text;
+        helpMessages.appendChild(node);
+        helpMessages.scrollTop = helpMessages.scrollHeight;
+        return node;
+      };
+      const addChatLink = (parent, label, href) => {
+        const a = document.createElement('a'); a.href = href; a.textContent = label;
+        a.className = 'inline-flex mt-2 mr-2 px-3 py-1.5 rounded border border-light-primary text-light-primary font-label text-label-sm hover:bg-light-primary hover:text-light-on-primary';
+        parent.appendChild(a);
+      };
+      const addChatOptions = (parent, options) => {
+        const wrap = document.createElement('div'); wrap.className = 'flex flex-wrap gap-2 mt-2';
+        options.forEach(option => {
+          const b = document.createElement('button'); b.type = 'button'; b.textContent = option.label;
+          b.className = 'px-3 py-1.5 rounded-full border border-light-primary text-light-primary text-xs hover:bg-light-primary hover:text-light-on-primary';
+          b.addEventListener('click', () => { if (chatbotInput) chatbotInput.value = option.query; chatbotForm?.requestSubmit(); });
+          wrap.appendChild(b);
         });
-      }
+        parent.appendChild(wrap);
+      };
+      const menuExploreUrl = (query='') => `#/menus${query ? `?search=${encodeURIComponent(query)}` : ''}`;
+      const answerChat = (question) => {
+        const q = normalizeFoodText(question);
+        const data = uniqueDishes(getMenuData());
+        const reply = addChatText('');
+        if (/^(hi|hello|hey|good morning|good evening)$/.test(q)) {
+          reply.textContent = 'Hello! What would you like to explore today?';
+          addChatOptions(reply, [{label:'Food & dishes',query:'food options'},{label:'Packages',query:'packages'},{label:'Event catering',query:'events'}]);
+          return;
+        }
+        if (/package|silver|premium|platinum|price|cost|budget/.test(q)) {
+          reply.textContent = 'We offer Silver, Premium and Platinum catering packages. Pricing is customised by event and guest count. Contact our team for a quotation.';
+          addChatLink(reply,'Explore packages','#/packages'); return;
+        }
+        if (/wedding|birthday|corporate|event|party|guest|booking|book|venue/.test(q)) {
+          reply.textContent = 'We cater weddings, social celebrations and corporate events. Share your date, venue and guest count to plan your event.';
+          addChatLink(reply,'Book your event','#/contact'); return;
+        }
+        if (/contact|phone|call|whatsapp|email|talk/.test(q)) {
+          reply.textContent = 'Call +91 98300 78211 or +91 98319 93523, or email enquiry.tastebuds@gmail.com.';
+          return;
+        }
+        if (/food|dish|menu|what can i eat|food options|something to eat/.test(q) && !/dal|biryani|paneer|chicken|fish|mutton|prawn|momo|sweet|dessert|rice|ice cream/.test(q)) {
+          reply.textContent = 'What type of dishes would you like to explore?';
+          addChatOptions(reply, [{label:'Vegetarian',query:'vegetarian dishes'},{label:'Non-vegetarian',query:'non vegetarian dishes'},{label:'Bengali',query:'Bengali dishes'},{label:'Starters',query:'starters'},{label:'Main course',query:'main course'},{label:'Desserts',query:'desserts'}]);
+          return;
+        }
+        let matches = findMenuMatches(q);
+        if (/vegetarian/.test(q)) matches = data.filter(d => /veg/i.test(d.section) || /vegetable|paneer|dal|chholey|kulcha|naan|roti|aloo|momo/i.test(d.name));
+        else if (/non vegetarian|non veg/.test(q)) matches = data.filter(d => /non.?veg|fish|chicken|mutton|prawn|seafood/i.test(`${d.section} ${d.name}`));
+        else if (/bengali/.test(q)) matches = data.filter(d => d.menu === 'bengali');
+        else if (/starter|appetizer/.test(q)) matches = data.filter(d => /starter|appetizer|charcoal grill/i.test(d.section));
+        else if (/main course/.test(q)) matches = data.filter(d => /main course/i.test(d.section));
+        else if (/dessert|sweet/.test(q)) matches = data.filter(d => /dessert|sweet ending|ice cream/i.test(d.section));
+        matches = uniqueDishes(matches);
+        if (matches.length) {
+          const exact = matches.filter(d => normalizeFoodText(d.name) === q);
+          const shown = (exact.length ? exact : matches).slice(0, 6);
+          const names = shown.map(d => `${d.name} — ${d.section} (${menuLabelMap[d.menu] || d.menu})`);
+          reply.textContent = `${exact.length ? 'Yes, we have that dish in our menu.' : 'Here are matching dishes from our menu:'}\n${names.join('\n')}${matches.length > shown.length ? `\n…and ${matches.length - shown.length} more options.` : ''}`;
+          const searchTerm = exact.length ? exact[0].name : q;
+          addChatLink(reply,'Explore these menu options',menuExploreUrl(searchTerm));
+          return;
+        }
+        reply.textContent = data.length
+          ? 'Sorry, this dish is not mentioned in our current menu. It may still be possible to arrange it for your event. Please contact our catering team to enquire.'
+          : 'I can’t access the dish list right now. Please contact our catering team for menu assistance.';
+        addChatLink(reply, 'Enquire with our team', '#/contact');
+        addChatLink(reply, 'WhatsApp us', 'https://wa.me/919830078211');
+        addChatLink(reply, 'Browse full menu', menuExploreUrl());
+      };
+      document.querySelectorAll('.help-q').forEach(btn => btn.addEventListener('click', () => {
+        addChatText(btn.textContent, true);
+        if (btn.dataset.reply && /package/i.test(btn.dataset.reply)) answerChat('packages');
+        else if (btn.dataset.reply && /menu includes|vegetarian/i.test(btn.dataset.reply)) answerChat('food options');
+        else answerChat('contact catering team');
+      }));
+      if (chatbotForm && chatbotInput && helpMessages) chatbotForm.addEventListener('submit', (event) => {
+        event.preventDefault(); const question = chatbotInput.value.trim(); if (!question) return;
+        addChatText(question, true); chatbotInput.value = ''; answerChat(question);
+      });
 
       // Lightbox
       const lbModal = document.getElementById('lightbox-modal');
@@ -1328,15 +1419,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           'Explore a thoughtfully curated selection of flavours, regional specialities, and culinary creations from Taste Buds\' official master menu and Sharbobiswase Bangaliana repertoire.',
           `<div class="mb-7 flex flex-col gap-4">
             <div class="flex flex-col sm:flex-row gap-3">
-              <label class="relative flex-1">
-                <span class="sr-only">Search dishes</span>
-                <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-light-on-surface-variant" aria-hidden="true">search</span>
-                <input id="menu-search" type="search" placeholder="Search a dish, ingredient or cuisine..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-4 py-3 focus:border-light-primary focus:ring-light-primary">
-              </label>
-              <a href="../../uploads/taste-buds-menu-79d184.pdf" download="Taste-Buds-Master-Menu.pdf" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded border border-light-primary text-light-primary font-label text-label-sm hover:bg-light-primary hover:text-light-on-primary transition-colors">
-                <span class="material-symbols-outlined" aria-hidden="true">picture_as_pdf</span> Master Menu PDF
-              </a>
-            </div>
+              <form id="menu-search-form" class="relative flex-1 flex gap-2">
+                <label class="relative flex-1">
+                  <span class="sr-only">Search dishes</span>
+                  <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-light-on-surface-variant" aria-hidden="true">search</span>
+                  <input id="menu-search" type="search" placeholder="Search a dish, ingredient or cuisine..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-4 py-3 focus:border-light-primary focus:ring-light-primary">
+                </label>
+                <button id="menu-search-submit" type="submit" disabled aria-disabled="true" aria-label="Search menu" class="shrink-0 px-5 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-md opacity-30 cursor-not-allowed transition-all duration-200 ease-in-out">Search</button>
+              </form>
+              </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3" aria-label="Open the menu PDFs">
               <a href="MENU/Taste_Buds_ICE_CREAMS_Menu.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-3 rounded border border-light-primary text-light-primary font-label text-label-sm hover:bg-light-primary hover:text-light-on-primary transition-colors">
                 <span class="material-symbols-outlined" aria-hidden="true">picture_as_pdf</span> Ice Creams Menu PDF
@@ -1354,13 +1445,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span class="material-symbols-outlined" aria-hidden="true">picture_as_pdf</span> Taste Buds Speciality Menu PDF
               </a>
             </div>
-            <div class="flex flex-wrap gap-2" role="group" aria-label="Filter menu by category">
-              <button type="button" data-diet="all" class="diet-btn px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">All Menu</button>
-              <button type="button" data-diet="veg" class="diet-btn px-4 py-2 rounded-full border border-light-outline-variant font-label text-label-md">Vegetarian</button>
-              <button type="button" data-diet="nonveg" class="diet-btn px-4 py-2 rounded-full border border-light-outline-variant font-label text-label-md">Non-Vegetarian</button>
-              <button type="button" data-diet="bengali" class="diet-btn px-4 py-2 rounded-full border border-light-outline-variant font-label text-label-md">Authentic Bengali</button>
-              <button type="button" data-diet="special" class="diet-btn px-4 py-2 rounded-full border border-light-outline-variant font-label text-label-md">Special Plates</button>
-            </div>
+            <div id="menu-filter-group" class="flex flex-wrap gap-2 transition-opacity duration-200" role="group" aria-label="Filter dishes by menu">
+              <button type="button" data-menu-filter="all" class="menu-filter-btn px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">All Menus</button>
+              <button type="button" data-menu-filter="ice" class="menu-filter-btn px-4 py-2 rounded-full border border-light-outline-variant font-label text-label-md">Ice Creams</button>
+              <button type="button" data-menu-filter="bengali" class="menu-filter-btn px-4 py-2 rounded-full border border-light-outline-variant font-label text-label-md">Bengali Heritage</button>
+              <button type="button" data-menu-filter="classic" class="menu-filter-btn px-4 py-2 rounded-full border border-light-outline-variant font-label text-label-md">Classic Celebration</button>
+              <button type="button" data-menu-filter="fusion" class="menu-filter-btn px-4 py-2 rounded-full border border-light-outline-variant font-label text-label-md">Grand Fusion</button>
+              <button type="button" data-menu-filter="speciality" class="menu-filter-btn px-4 py-2 rounded-full border border-light-outline-variant font-label text-label-md">Taste Buds Speciality</button>
+              </div>
             <p class="font-body text-body-sm text-light-on-surface-variant">Browse the dishes listed in our menu. Search checks the available menu items and does not treat unlisted dishes as available.</p>
           </div>
           <div id="menu-results" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" aria-live="polite"></div>
@@ -1374,7 +1466,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
           <div class="flex justify-center mt-7">
-            <button id="menu-show-more" type="button" class="px-6 py-3 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors">Show More</button>
+            <div class="flex justify-center gap-3"><button id="menu-show-more" type="button" class="px-6 py-3 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors">Show More</button><button id="menu-show-less" type="button" hidden class="px-6 py-3 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors">Show Less</button></div>
           </div>`
         ),
         '/live-food-stations': () => pageShell(
@@ -1755,80 +1847,114 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           const menuResults = subContainer.querySelector('#menu-results');
           if (menuResults) {
             const menuSearch = subContainer.querySelector('#menu-search');
+            const menuSearchSubmit = subContainer.querySelector('#menu-search-submit');
             const menuEmpty = subContainer.querySelector('#menu-empty');
             const showMoreBtn = subContainer.querySelector('#menu-show-more');
-            const menuItems = [
-              {name:'Paneer Shashlik',type:'veg',category:'Vegetarian Starter',desc:'Grilled paneer with peppers and a savoury marinade.',image:'images/image_12.png',special:true},
-              {name:'Cheese Corn Roll',type:'veg',category:'Vegetarian Starter',desc:'Crisp rolls with a creamy cheese and corn filling.',image:'images/image_12.png'},
-              {name:'Dahi Ke Kebab',type:'veg',category:'Vegetarian Starter',desc:'Soft, delicately spiced yoghurt kebabs.',image:'images/image_12.png'},
-              {name:'Honey Chilli Babycorn',type:'veg',category:'Vegetarian Starter',desc:'Crisp babycorn tossed in a sweet and spicy glaze.',image:'images/image_12.png'},
-              {name:'Jalapeno Cheese Poppers',type:'veg',category:'Vegetarian Starter',desc:'A cheesy bite with a gentle jalapeño kick.',image:'images/image_12.png'},
-              {name:'Hara Bhara Kebab',type:'veg',category:'Vegetarian Starter',desc:'Herb and vegetable kebabs with Indian spices.',image:'images/image_12.png'},
-              {name:'Dal Makhani',type:'veg',category:'Vegetarian Main Course',desc:'Slow-cooked lentils finished with a rich, creamy texture.',image:'images/image_13.png'},
-              {name:'Kashmiri Aloo Dum',type:'veg',category:'Vegetarian Main Course',desc:'Baby potatoes in a fragrant Kashmiri-style gravy.',image:'images/image_13.png'},
-              {name:'Paneer Tikka Lababdar',type:'veg',category:'Vegetarian Main Course',desc:'Paneer in a rich tomato-based gravy.',image:'images/image_13.png',special:true},
-              {name:'Malai Kofta',type:'veg',category:'Vegetarian Main Course',desc:'Delicate kofta dumplings in a creamy curry.',image:'images/image_13.png'},
-              {name:'Navratan Korma',type:'veg',category:'Vegetarian Main Course',desc:'A mild mixed-vegetable curry with nuts and fruit.',image:'images/image_13.png'},
-              {name:'Zafrani Pulao',type:'veg',category:'Rice & Accompaniments',desc:'Fragrant saffron-style rice preparation.',image:'images/image_13.png',special:true},
-              {name:'Tangra Chilli Chicken',type:'nonveg',category:'Non-Vegetarian Starter',desc:'A bold, Indo-Chinese chicken favourite.',image:'images/image_2.png'},
-              {name:'Chicken Lat Mei Kai',type:'nonveg',category:'Non-Vegetarian Starter',desc:'A flavourful chicken starter with a savoury finish.',image:'images/image_2.png'},
-              {name:'Panko Fried Fish',type:'nonveg',category:'Non-Vegetarian Starter',desc:'Fish coated in crisp panko crumbs.',image:'images/image_2.png',special:true},
-              {name:'Golden Fried Prawns',type:'nonveg',category:'Seafood Starter',desc:'Golden, crisp prawns prepared for sharing.',image:'images/image_2.png',special:true},
-              {name:'Chicken Pyare Kebab',type:'nonveg',category:'Non-Vegetarian Starter',desc:'A tender chicken kebab with aromatic seasoning.',image:'images/image_2.png'},
-              {name:'Fish Paturi',type:'nonveg',category:'Bengali Speciality',desc:'Fish wrapped with mustard spices and traditionally cooked.',image:'images/image_9.png',bengali:true,special:true},
-              {name:'Prawn Malaikari',type:'nonveg',category:'Bengali Speciality',desc:'Prawns in a gently spiced coconut-based curry.',image:'images/image_9.png',bengali:true,special:true},
-              {name:'Golbarir Kosha Mangsho',type:'nonveg',category:'Bengali Speciality',desc:'A slow-cooked, richly spiced Bengali mutton preparation.',image:'images/image_9.png',bengali:true,special:true},
-              {name:'Chicken Dak Bunglow',type:'nonveg',category:'Non-Vegetarian Main Course',desc:'A classic chicken preparation with robust flavours.',image:'images/image_3.png'},
-              {name:'Mutton Dum Biryani',type:'nonveg',category:'Rice & Main Course',desc:'Aromatic rice layered with slow-cooked mutton.',image:'images/image_3.png',special:true},
-              {name:'Aam Porar Sharbot',type:'veg',category:'Authentic Bengali',desc:'A refreshing roasted raw mango drink.',image:'images/image_9.png',bengali:true},
-              {name:'Gandhoraj Ghol',type:'veg',category:'Authentic Bengali',desc:'A cooling yoghurt drink with fragrant Gondhoraj lime.',image:'images/image_9.png',bengali:true},
-              {name:'Mini Mochar Chop',type:'veg',category:'Authentic Bengali Starter',desc:'A crisp banana-blossom croquette.',image:'images/image_9.png',bengali:true},
-              {name:'Postor Bora',type:'veg',category:'Authentic Bengali Starter',desc:'Traditional poppy-seed fritters.',image:'images/image_9.png',bengali:true},
-              {name:'Radhaballavi',type:'veg',category:'Authentic Bengali',desc:'Bengal-style stuffed and fried bread.',image:'images/image_9.png',bengali:true},
-              {name:'Cholar Dal Narkel Die',type:'veg',category:'Authentic Bengali',desc:'Bengal-style chana dal with coconut.',image:'images/image_9.png',bengali:true},
-              {name:'Golda Chingrir Malaikari',type:'nonveg',category:'Authentic Bengali Seafood',desc:'Freshwater prawns in a coconut-rich Bengali curry.',image:'images/image_9.png',bengali:true,special:true},
-              {name:'Chital Macher Muitha',type:'nonveg',category:'Authentic Bengali Seafood',desc:'Traditional fish dumplings in a Bengali gravy.',image:'images/image_9.png',bengali:true},
-              {name:'Basanti Pulao',type:'veg',category:'Authentic Bengali',desc:'Fragrant yellow rice with a gentle sweetness.',image:'images/image_9.png',bengali:true},
-              {name:'Hot Malpua',type:'veg',category:'Bengali Dessert',desc:'Warm, syrup-soaked traditional pancakes.',image:'images/image_9.png',bengali:true},
-              {name:'Kesaria Jalebi Rabri',type:'veg',category:'Dessert',desc:'Crisp saffron jalebi served with creamy rabri.',image:'images/image_11.png',special:true},
-              {name:'Stone Ice Cream',type:'veg',category:'Dessert',desc:'Freshly prepared ice cream with selected flavours.',image:'images/image_11.png',special:true}
-            ];
+            const menuSource = window.tasteBudsMenuSource;
+            const menuQuota = {"ice": 8, "bengali": 10, "classic": 12, "fusion": 10};
+            const shuffleList = (list) => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+            const menuDishes = shuffleList([
+              ...Object.entries(menuQuota).flatMap(([key, count]) => shuffleList(menuSource.filter(d => d.menu === key)).slice(0, count)),
+              ...menuSource.filter(d => d.menu === 'biryani'),
+            ]);
+            const menuLabels = {"ice": "Ice Creams", "bengali": "Bengali Heritage", "classic": "Classic Celebration", "fusion": "Grand Fusion", "speciality": "Taste Buds Speciality", "biryani": "Classic Celebration"};
+            const menuBannerImages = {};
+            const menuCardImages = {"ice": "images/menu-ice-creams.png", "bengali": "images/menu-bengali-heritage.png", "classic": "images/menu-classic-celebration.png", "fusion": "images/menu-grand-fusion.png", "speciality": "images/menu-taste-buds-speciality.png", "biryani": "images/menu-taste-buds-speciality.png"};
+            const PAGE_SIZE = 6;
+            const MORE_STEP = 8;
+            const showLessBtn = subContainer.querySelector('#menu-show-less');
             let activeMenuFilter = 'all';
-            let expandedMenu = false;
+            let submittedQuery = '';
+            let shownCount = PAGE_SIZE;
             const renderMenu = () => {
-              const query = (menuSearch?.value || '').trim().toLowerCase();
-              const filtered = menuItems.filter(item => {
-                const matchesFilter = activeMenuFilter === 'all' ||
-                  (activeMenuFilter === 'veg' && item.type === 'veg') ||
-                  (activeMenuFilter === 'nonveg' && item.type === 'nonveg') ||
-                  (activeMenuFilter === 'bengali' && item.bengali) ||
-                  (activeMenuFilter === 'special' && item.special);
-                const matchesQuery = !query || `${item.name} ${item.category} ${item.desc}`.toLowerCase().includes(query);
-                return matchesFilter && matchesQuery;
-              });
-              const visible = expandedMenu ? filtered : filtered.slice(0, 6);
-              menuResults.innerHTML = visible.map(item => `<article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm"><img src="${item.image}" alt="${item.name}" loading="lazy" class="w-full aspect-[16/10] object-cover"><div class="p-4"><p class="font-label text-label-xs uppercase tracking-wide text-light-secondary">${item.category}</p><h3 class="font-headline text-headline-sm text-light-on-surface mt-1">${item.name}</h3><p class="font-body text-body-sm text-light-on-surface-variant mt-2">${item.desc}</p></div></article>`).join('');
-              menuEmpty.hidden = filtered.length !== 0;
-              showMoreBtn.hidden = filtered.length <= 6;
-              showMoreBtn.textContent = expandedMenu ? 'Show Less' : 'Show More';
-              if (filtered.length === 0 && query) {
-                menuEmpty.querySelector('h3').textContent = 'This item is not in our current menu';
-              } else {
-                menuEmpty.querySelector('h3').textContent = 'No dishes in this category yet';
+              const query = submittedQuery.trim().toLowerCase();
+              const menuBanner = subContainer.querySelector('#menu-banner');
+              if (menuBanner) {
+                const bannerSrc = menuBannerImages[activeMenuFilter] || '';
+                menuBanner.hidden = !bannerSrc;
+                if (bannerSrc) { menuBanner.src = bannerSrc; menuBanner.alt = `${menuLabels[activeMenuFilter]} menu`; }
               }
+              let list = activeMenuFilter === 'all'
+                ? menuDishes.filter((d, i, arr) => arr.findIndex(x => x.name === d.name) === i)
+                : (menuQuota[activeMenuFilter] ? menuDishes : menuSource).filter(d => d.menu === activeMenuFilter);
+              list = list.filter(d => !query || `${d.name} ${d.section} ${menuLabels[d.menu]}`.toLowerCase().includes(query));
+              // During a submitted search, visually de-emphasise category filters.
+              // Keep All Menus active so users can return to the default catalogue.
+              const filterGroup = subContainer.querySelector('#menu-filter-group');
+              if (filterGroup) {
+                filterGroup.querySelectorAll('.menu-filter-btn').forEach(btn => {
+                  const isAll = btn.dataset.menuFilter === 'all';
+                  btn.classList.toggle('opacity-40', Boolean(query) && !isAll);
+                  btn.classList.toggle('opacity-100', !query || isAll);
+                });
+              }
+              menuResults.innerHTML = list.slice(0, shownCount).map(d => `<article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden shadow-sm"><img src="${menuCardImages[d.menu] || ''}" alt="" loading="lazy" class="w-full aspect-[16/10] object-cover"><div class="p-5"><p class="font-label text-label-xs uppercase tracking-wide text-light-secondary">${menuLabels[d.menu]} &middot; ${d.section}</p><h3 class="font-headline text-headline-sm text-light-on-surface mt-2">${d.name}</h3></div></article>`).join('');
+              menuEmpty.hidden = list.length !== 0;
+              showMoreBtn.hidden = shownCount >= list.length;
+              showLessBtn.hidden = shownCount <= PAGE_SIZE;
+              menuEmpty.querySelector('h3').textContent = (list.length === 0 && query)
+                ? 'This item is not in our current menu'
+                : 'No dishes in this category yet';
             };
-            subContainer.querySelectorAll('.diet-btn').forEach(btn => btn.addEventListener('click', () => {
-              activeMenuFilter = btn.dataset.diet;
-              expandedMenu = false;
-              subContainer.querySelectorAll('.diet-btn').forEach(b => {
+            subContainer.querySelectorAll('.menu-filter-btn').forEach(btn => btn.addEventListener('click', () => {
+              activeMenuFilter = btn.dataset.menuFilter;
+              shownCount = PAGE_SIZE;
+              // All Menus is the reset/home state: clear the search and show the first six dishes.
+              if (activeMenuFilter === 'all') {
+                submittedQuery = '';
+                if (menuSearch) menuSearch.value = '';
+                if (menuSearchSubmit) {
+                  menuSearchSubmit.disabled = true;
+                  menuSearchSubmit.setAttribute('aria-disabled', 'true');
+                  menuSearchSubmit.classList.add('opacity-30', 'cursor-not-allowed');
+                  menuSearchSubmit.classList.remove('opacity-100', 'cursor-pointer', 'shadow-sm');
+                }
+              }
+              subContainer.querySelectorAll('.menu-filter-btn').forEach(b => {
                 const selected = b === btn;
                 b.classList.toggle('bg-light-primary', selected);
                 b.classList.toggle('text-light-on-primary', selected);
               });
               renderMenu();
             }));
-            menuSearch?.addEventListener('input', () => { expandedMenu = false; renderMenu(); });
-            showMoreBtn?.addEventListener('click', () => { expandedMenu = !expandedMenu; renderMenu(); });
+            // Search is submitted explicitly; typing alone never changes the menu results.
+            const syncSearchButton = () => {
+              const hasText = Boolean((menuSearch?.value || '').trim());
+              if (menuSearchSubmit) {
+                menuSearchSubmit.disabled = !hasText;
+                menuSearchSubmit.setAttribute('aria-disabled', String(!hasText));
+                // Keep the button visibly faded and disabled until the user enters a query.
+                menuSearchSubmit.classList.toggle('opacity-30', !hasText);
+                menuSearchSubmit.classList.toggle('cursor-not-allowed', !hasText);
+                menuSearchSubmit.classList.toggle('opacity-100', hasText);
+                menuSearchSubmit.classList.toggle('cursor-pointer', hasText);
+                menuSearchSubmit.classList.toggle('shadow-sm', hasText);
+              }
+            };
+            menuSearch?.addEventListener('input', syncSearchButton);
+            subContainer.querySelector('#menu-search-form')?.addEventListener('submit', (event) => {
+              event.preventDefault();
+              const typedQuery = (menuSearch?.value || '').trim();
+              if (!typedQuery) return;
+              submittedQuery = typedQuery;
+              shownCount = PAGE_SIZE;
+              renderMenu();
+              menuResults.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+            const menuQuery = new URLSearchParams(window.location.hash.split('?')[1] || '').get('search');
+            if (menuQuery && menuSearch) {
+              menuSearch.value = menuQuery;
+              submittedQuery = menuQuery;
+              shownCount = PAGE_SIZE;
+              renderMenu();
+            }
+            syncSearchButton();
+            showMoreBtn?.addEventListener('click', () => { shownCount += MORE_STEP; renderMenu(); });
+            showLessBtn?.addEventListener('click', () => {
+              shownCount = PAGE_SIZE;
+              renderMenu();
+              menuResults.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
             renderMenu();
           }
 

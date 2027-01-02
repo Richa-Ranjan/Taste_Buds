@@ -1,130 +1,33 @@
-# TasteBuds – Luxury Catering Website Redesign
+# Taste Buds — Next.js migration
 
-<p align="center">
-  <img src="screen.png" alt="TasteBuds Website Preview" width="100%">
-</p>
+A TypeScript + Next.js App Router + Tailwind project built from the supplied Taste Buds HTML, images and menu PDFs. Existing brand colours, typography, page copy, navigation content, menu catalogue, gallery, chatbot and enquiry form markup are retained.
 
-<h2 align="center">TasteBuds | A Modern Luxury Catering Experience</h2>
-
-<p align="center">
-  A modern website redesign concept for TasteBuds Catering, focused on elegant visuals, premium presentation, smooth interactions, and a better customer booking experience.
-</p>
-
-<p align="center">
-  <a href=https://tastebuds-one.vercel.app/#/>🌐 Live Demo</a> •
-  <a href="https://tastebuds.co.in/">Original Website</a> •
-  <a href="https://github.com/Richa-Ranjan/Taste_Buds">GitHub Repository</a>
-</p>
-
----
-
-## 📌 Project Overview
-
-TasteBuds is a luxury catering website redesign concept inspired by the existing TasteBuds catering business website.
-
-The objective of this project is to reimagine the digital experience with a modern, sophisticated and visually engaging interface that reflects the quality and elegance expected from a premium catering brand.
-
-Rather than simply replicating the existing website, this redesign explores a more refined visual identity, improved navigation, interactive sections, and a customer-friendly approach to exploring catering services and packages.
-
-**Original Website:** https://tastebuds.co.in/
-
-**Redesign Concept:** Developed independently as a modern website experience.
-
-## ✨ Key Highlights
-
-- Premium and elegant visual design.
-- Modern layouts with high-quality food and event imagery.
-- Smooth animations and interactive UI elements.
-- Responsive design for desktop, tablet and mobile.
-- Improved navigation and structured content.
-- Dedicated catering package experiences.
-- Customer-friendly enquiry and booking journey.
-- Floating WhatsApp contact and help accessibility.
-
-## 🍽️ Website Sections
-
-| Section | Description |
-|---|---|
-| Home | Premium landing experience introducing the brand. |
-| About Us | Brand introduction and catering philosophy. |
-| Services | Wedding, corporate, social and other catering services. |
-| Catering Packages | Silver, Premium and Platinum package experiences. |
-| Package Details | Dedicated information about package offerings and benefits. |
-| Contact | Customer enquiries and contact information. |
-
-## 🚀 Design & Experience Improvements
-
-### 1. Modern Visual Identity
-A more sophisticated interface using premium layouts, typography, imagery, spacing and visual hierarchy.
-
-### 2. Interactive Catering Packages
-Dedicated package experiences that help visitors understand the offerings and differences between Silver, Premium and Platinum options.
-
-### 3. Improved Customer Journey
-A more structured experience for visitors exploring services, packages and catering requirements.
-
-### 4. Accessibility & Navigation
-Persistent WhatsApp contact and help options, alongside simplified navigation for easier access across pages.
-
-### 5. Responsive Experience
-Layouts designed to adapt to different screen sizes and devices.
-
-## 🖼️ Visual Preview
-
-The repository includes screenshots and image assets used in the website.
-
-
-**Website Assets**
-
-Explore the [`images`](images/) directory for the visual assets used in the project.
-
-## 🛠️ Technologies Used
-
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Web Design
-
-## 💻 Run Locally
-
-Clone the repository:
+## Run locally
 
 ```bash
-git clone https://github.com/Richa-Ranjan/Taste_Buds.git
+npm install
+npm run dev
 ```
 
-Navigate into the project:
+Open http://localhost:3000. Production: `npm run build` then `npm start`.
 
-```bash
-cd Taste_Buds
-```
+## Project layout
 
-Open `code.html` in your browser.
+- `src/app/` — App Router, clean-path catch-all page, API route and global styles
+- `src/components/LegacySite.tsx` — mounts the preserved site experience
+- `src/legacy/home-markup.ts` — source homepage markup migrated into the app
+- `src/legacy/site-runtime.ts` — existing interactions and page templates, updated to clean URLs and browser history
+- `public/images/` — supplied images and extracted logo
+- `public/menus/` — supplied menu PDFs
 
-Alternatively, use the VS Code Live Server extension for local development.
+## Important integration notes
 
-## 🌐 Live Demo
+1. **Enquiry delivery:** set `GOOGLE_APPS_SCRIPT_URL` in `.env.local` to the existing Google Apps Script Web App endpoint. Without it, the API safely reports that the enquiry was not saved and the UI's WhatsApp fallback remains available. Do not put this secret URL in browser code.
+2. **Google reviews:** the source HTML intentionally contained no verified review cards. This project adds a review section linking to Google, but does not invent seven customer testimonials. Supply the exact seven approved Google review texts, reviewer display names, ratings and dates (or an approved review provider feed) before rendering those cards.
+3. **Chat privacy:** chatbot messages are maintained in the visitor's current page/browser memory only; no conversation transcript is sent to a shared server or stored as a shared conversation. Reloading clears the visible chat. This is a local menu/help chatbot, not an authenticated AI chat service.
+4. **Booking dates:** date input is constrained from the visitor's local current date through three years ahead; submit validation repeats the same rule. Server-side API validation also enforces the range.
+5. **Authentication:** the existing login/register UI is a front-end demo backed by browser localStorage, not production authentication. Connect a real identity provider and database before using it for real accounts or sensitive data.
 
-**Live Website:** https://tastebuds-one.vercel.app/#/
+## Images and menus
 
-## 🎯 Project Objective
-
-The goal is to demonstrate how an existing catering business website can be reimagined with a more premium digital presence, stronger visual storytelling, intuitive navigation and an improved customer experience.
-
-This project represents a frontend redesign concept and is not a replacement for the original business website.
-
----
-
-## 👩‍💻 Developed By
-
-**Richa Ranjan**
-
-- GitHub: https://github.com/Richa-Ranjan
-- LinkedIn: https://linkedin.com/in/rranjan-tech/
-- Portfolio: https://richa-ranjan-portfolio.vercel.app/
-
----
-
-<p align="center">
-  <b>TasteBuds – Where Every Celebration Deserves a Beautiful Experience.</b>
-</p>
+The original image filenames are preserved under `public/images/`. The five supplied PDF menus are in `public/menus/`.

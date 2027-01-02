@@ -4,40 +4,35 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;700&family=Source+Code+Pro:wght@500&display=swap');
-
 html { scroll-behavior: smooth; }
 body { margin: 0; }
-.material-symbols-outlined { display:inline-block; width:1em; height:1em; line-height:1!important; box-sizing:content-box; overflow:hidden; white-space:nowrap; direction:ltr; vertical-align:middle; }
-[hidden] { display:none!important; }
-
-    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
-    [hidden] { display: none !important; }
-    html { scroll-behavior: smooth; }
-    .hero-slide { transition: opacity 700ms ease-in-out; }
-    .tb-hover-card { transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease; }
-    .tb-hover-card:active { transform: scale(0.995); }
-    .tb-nav-dropdown-panel { opacity: 0; transform: translateY(4px); transition: opacity 180ms ease, transform 180ms ease; }
-    .tb-nav-dropdown:hover .tb-nav-dropdown-panel,
-    .tb-nav-dropdown:focus-within .tb-nav-dropdown-panel,
-    .tb-nav-dropdown.is-open .tb-nav-dropdown-panel { display: block; opacity: 1; transform: translateY(0); }
-    @media (hover: hover) {
-      .tb-hover-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -10px rgba(65, 3, 18, 0.16); border-color: #410312; }
-    }
-    @keyframes tb-ticker-scroll {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
-    }
-    .tb-ticker-track {
-      display: flex;
-      width: max-content;
-      animation: tb-ticker-scroll 36s linear infinite;
-      will-change: transform;
-    }
-    .tb-ticker-viewport:hover .tb-ticker-track,
-    .tb-ticker-viewport:focus-within .tb-ticker-track {
-      animation-play-state: paused;
-    }
+.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+.hero-slide { transition: opacity 700ms ease-in-out; }
+.tb-hover-card { transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease; }
+.tb-hover-card:active { transform: scale(0.995); }
+.tb-nav-dropdown-panel { opacity: 0; transform: translateY(4px); transition: opacity 180ms ease, transform 180ms ease; }
+.tb-nav-dropdown:hover .tb-nav-dropdown-panel,
+.tb-nav-dropdown:focus-within .tb-nav-dropdown-panel,
+.tb-nav-dropdown.is-open .tb-nav-dropdown-panel { display: block; opacity: 1; transform: translateY(0); }
+@media (hover: hover) {
+  .tb-hover-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -10px rgba(65, 3, 18, 0.16); border-color: #410312; }
+}
+@keyframes tb-ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.tb-ticker-track {
+  display: flex;
+  width: max-content;
+  animation: tb-ticker-scroll 36s linear infinite;
+  will-change: transform;
+}
+.tb-ticker-viewport:hover .tb-ticker-track,
+.tb-ticker-viewport:focus-within .tb-ticker-track {
+  animation-play-state: paused;
+}
   
 /* Date input: keep the native calendar constraints visible and accessible. */
 input[type="date"]:invalid { border-color: #BA1A1A; }

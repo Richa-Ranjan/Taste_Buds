@@ -1,35 +1,39 @@
-# Taste Buds — Premium Catering & Culinary Experiences
+# Taste Buds | Premium Catering & Culinary Experiences
 
-A modern, responsive catering website for **Taste Buds**, built with Next.js. The project migrates the original single-page HTML website into a structured Next.js application, making future CRM integration and feature development easier.
+A premium, responsive catering website developed for **Taste Buds**, showcasing its culinary offerings, catering services, menus, and customer enquiry experience.
 
-## 🌐 Links
+The project has been migrated from a traditional single-page HTML website to a modern **Next.js application**, providing a more structured and scalable foundation for future enhancements and CRM integration.
 
+## 🌐 Project Links
+
+- **Live Website:** https://taste-buds-seven.vercel.app/
 - **Original Website:** https://tastebuds.co.in/
-- **GitHub Repository:** https://github.com/Richa-Ranjan/Taste_Buds
-- **Next.js Deployment:** Coming soon
 
-## ✨ Features
+## ✨ Key Features
 
-- Premium, responsive website design
-- Catering services and business information
-- Food and catering menu catalogue
-- Image gallery
-- Interactive chatbot
-- Customer enquiry and booking form
-- Responsive navigation and user interface
-- Google Reviews integration link
+- **Premium UI/UX:** Clean, elegant, and responsive design aligned with the Taste Buds brand identity.
+- **Catering Services:** Dedicated presentation of catering offerings and business information.
+- **Digital Menu Catalogue:** Organised food menus for customers to explore.
+- **Food Gallery:** Visual showcase of culinary creations and catering experiences.
+- **Interactive Chatbot:** Conversational interface to assist visitors with relevant information.
+- **Customer Enquiry Form:** Structured enquiry submission experience.
+- **Responsive Navigation:** Optimised browsing experience across desktop, tablet, and mobile devices.
+- **Google Reviews Integration:** Direct access to the brand's Google reviews.
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
-- **Framework:** Next.js 15 (App Router)
-- **Frontend:** React.js, TypeScript
-- **Styling:** Tailwind CSS
-- **Backend:** Next.js API Routes
-- **Integration:** Google Apps Script
-- **Deployment:** Vercel
-- **Version Control:** Git & GitHub
+| Category | Technologies |
+|---|---|
+| Framework | Next.js 15 |
+| Frontend | React.js, TypeScript |
+| Styling | Tailwind CSS |
+| Architecture | Next.js App Router |
+| API | Next.js API Routes |
+| Integration | Google Apps Script |
+| Deployment | Vercel |
+| Version Control | Git, GitHub |
 
-## 📁 Project Structure
+## 📂 Project Architecture
 
 ```text
 Taste_Buds/
@@ -50,80 +54,36 @@ Taste_Buds/
 │   └── legacy/
 │       ├── home-markup.ts
 │       └── site-runtime.ts
-├── .env.example
 ├── next.config.ts
 ├── package.json
-├── package-lock.json
 ├── tailwind.config.ts
 └── tsconfig.json
 ```
 
-## 🚀 Getting Started
+## ⚙️ Implementation Highlights
 
-### 1. Clone the repository
+- Migrated the original website into a Next.js App Router architecture.
+- Organised the application into dedicated components and supporting modules.
+- Preserved the existing brand identity, visual styling, content, and menu catalogue.
+- Structured public assets under the `public` directory.
+- Implemented an API route for handling customer enquiries.
+- Established a foundation for future CRM connectivity and backend enhancements.
 
-```bash
-git clone https://github.com/Richa-Ranjan/Taste_Buds.git
-cd Taste_Buds
-```
+## 🚀 Future Scope
 
-### 2. Install dependencies
-
-```bash
-npm install
-```
-
-### 3. Configure environment variables
-
-Create a `.env.local` file in the project root.
-
-```env
-GOOGLE_APPS_SCRIPT_URL=your_google_apps_script_url
-```
-
-Add the actual deployed Google Apps Script URL if enquiry submission is configured. Do not commit private environment values to GitHub.
-
-### 4. Run the development server
-
-```bash
-npm run dev
-```
-
-Open http://localhost:3000 in your browser.
-
-### 5. Build for production
-
-```bash
-npm run build
-```
-
-### 6. Start the production server
-
-```bash
-npm start
-```
-
-## 🔧 Future Enhancements
-
-- CRM integration for managing customer enquiries
-- Backend-powered customer and enquiry management
-- Production-ready authentication
-- Improved chatbot integration
-- Enhanced booking and customer management workflows
-
-## 📌 Notes
-
-- The chatbot currently maintains conversation state in the browser.
-- Login and registration functionality is a demonstration and is not production authentication.
-- Enquiry delivery depends on the configured Google Apps Script integration.
+- CRM integration and centralised enquiry management.
+- Enhanced customer booking and management workflows.
+- Production-ready authentication.
+- Advanced chatbot capabilities.
+- Backend-driven content and menu management.
 
 ## 👩‍💻 Developer
 
 **Richa Ranjan**
 
-- GitHub: https://github.com/Richa-Ranjan
-- LinkedIn: https://linkedin.com/in/rranjan-tech
+- [GitHub](https://github.com/Richa-Ranjan)
+- [LinkedIn](https://linkedin.com/in/rranjan-tech)
 
 ---
 
-*Built to modernize the Taste Buds digital experience and support future business and CRM integrations.*
+**Taste Buds — Bringing Culinary Experiences to Life.**
